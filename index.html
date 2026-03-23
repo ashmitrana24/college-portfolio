@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashmit Rana | Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <!-- AOS Scroll Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="page-background">
+    <div class="page-frame">
+      <div class="page-inner">
+        <header class="navbar">
+          <div class="container nav-inner">
+            <div class="logo">Ashmit's<span>Portfolio</span></div>
+            <nav class="nav-links">
+              <a href="#projects">Projects</a>
+              <a href="#experience">Experience</a>
+              <a href="#education">Education</a>
+              <a href="#certifications">Certifications</a>
+              <a href="#skills">Skills</a>
+              <a href="#leetcode">LeetCode</a>
+              <a href="#contact">Contact</a>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </header>
+
+        <main>
+          <!-- Hero / Poster -->
+          <section class="page-section hero" id="top">
+            <div class="container hero-layout">
+              <div class="hero-meta" data-aos="fade-down">
+                <div class="hero-page-pill">
+                  <span>01</span>
+                </div>
+                <div class="hero-meta-text">
+                  <span class="hero-meta-label">Main Page</span>
+                  <span class="hero-meta-role">Full Stack Developer</span>
+                </div>
+              </div>
+
+              <div class="hero-main" data-aos="fade-up">
+                <div class="hero-content">
+                  <p class="hero-label">ASHMIT RANA</p>
+                  <h1 class="hero-heading">Full Stack <br/><span>Developer</span></h1>
+                  <p class="hero-about-intro">
+                    Hi, I'm <strong class="highlight">Ashmit Rana</strong>, a full stack developer who loves
+                    crafting performant, minimal interfaces backed by robust backends.
+                    I design, build, and deploy end‑to‑end solutions with a focus on 
+                    user experience and technical excellence.
+                  </p>
+                  <div class="hero-actions">
+                    <button class="btn primary" onclick="document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })">
+                      View Work
+                    </button>
+                    <button class="btn ghost" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">
+                      Get in Touch
+                    </button>
+                  </div>
+                </div>
+                <div class="hero-visual">
+                  <div class="profile-image-wrapper">
+                    <img src="portfolio.jpeg" alt="Ashmit Rana" class="profile-image">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+
+          <!-- Works strip -->
+          <section class="page-section works-strip" aria-hidden="true">
+            <div class="container works-strip-inner">
+              <span>MY WORKS</span>
+              <span>MY WORKS</span>
+              <span>MY WORKS</span>
+              <span>MY WORKS</span>
+            </div>
+          </section>
+
+          <!-- Projects Section -->
+          <section class="page-section" id="projects">
+            <div class="container projects-layout">
+              <div class="section-header" data-aos="fade-up">
+                <h2>Projects</h2>
+              </div>
+              <div class="projects-grid poster-style">
+                <article class="project-card" data-aos="fade-up" data-aos-delay="40">
+                  <header class="project-header">
+                    <p class="project-name">Project Zia</p>
+                  </header>
+                  <div class="project-image-container">
+                    <img src="p1.png" alt="Project Zia" class="project-img">
+                  </div>
+                  <div class="project-body">
+                    <p>
+                      Built and deployed a Discord bot on AWS EC2 serving multi-turn FAANG-style mock interviews leveraging Google Gemini API for problem breakdowns and rubrics.
+                    </p>
+                    <div class="project-tags">
+                      <span>Node.js</span><span>Google Gemini API</span><span>AWS EC2</span><span>Judge0</span>
+                    </div>
+                  </div>
+                  <footer class="project-footer">
+                    <a href="https://github.com/ashmitrana24/Project-Zia" target="_blank" rel="noreferrer">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </footer>
+                </article>
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="80">
+                  <header class="project-header">
+                    <p class="project-name">Dentwise</p>
+                  </header>
+                  <div class="project-image-container">
+                    <img src="p2.png" alt="Dentwise" class="project-img">
+                  </div>
+                  <div class="project-body">
+                    <p>
+                      A modern appointment booking platform with secure authentication, automated email notifications, and Vapi AI voice scheduling for premium users.
+                    </p>
+                    <div class="project-tags">
+                      <span>Next.js</span><span>PostgreSQL</span><span>Clerk</span><span>TanStack Query</span>
+                    </div>
+                  </div>
+                  <footer class="project-footer">
+                    <a href="https://github.com/ashmitrana24/dentwise" target="_blank" rel="noreferrer">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </footer>
+                </article>
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="120">
+                  <header class="project-header">
+                    <p class="project-name">Dijkstra's Visualizer</p>
+                  </header>
+                  <div class="project-image-container">
+                    <img src="p3.png" alt="Dijkstra's Visualizer" class="project-img">
+                  </div>
+                  <div class="project-body">
+                    <p>
+                      Dijkstra's algorithm visualizer featuring 2D grid and real-world map-based graph models with dynamic path reconstruction and metrics.
+                    </p>
+                    <div class="project-tags">
+                      <span>Next.js 15</span><span>TypeScript</span><span>Tailwind CSS</span><span>React Hooks</span>
+                    </div>
+                  </div>
+                  <footer class="project-footer">
+                    <a href="https://github.com/ashmitrana24/Dijkstras-pathfinder" target="_blank" rel="noreferrer">
+                      <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                  </footer>
+                </article>
+              </div>
+            </div>
+          </section>
+
+    <!-- Experience Timeline -->
+    <section class="section" id="experience">
+      <div class="container section-inner">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Experience</h2>
+          <p>A timeline of my journey so far.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <!-- Experience 1: Tetrics -->
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <p class="timeline-date">March 2026 – Present</p>
+              <h3><span class="role-tag">SDE Intern</span> • Tetrics</h3>
+              <p>
+                Developing a Django‑based Anti‑Money Laundering (AML) platform leveraging Web3 and Blockchain technologies. 
+                Utilizing Docker and AWS for scalable deployment, and integrating Stripe for secure payment processing.
+              </p>
+            </div>
+          </div>
+
+          <!-- Experience 2: Bluestock Fintech -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <p class="timeline-date">July 2025 – September 2025</p>
+              <h3><span class="role-tag">SDE Intern</span> • Bluestock Fintech</h3>
+              <p>
+                Engineered a real-time financial analytics pipeline processing 10,000+ events/sec using Kafka and REST APIs. 
+                Optimized performance by introducing Redis caching, cutting response times by 45%.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container section-inner">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Education</h2>
+          <p>My academic foundation.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-line"></div>
+          
+          <!-- College -->
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <p class="school-name-top">Lovely Professional University, Punjab</p>
+              <p class="timeline-date">2023 – Present</p>
+              <h3>B.Tech in Computer Science and Engineering</h3>
+              <p class="edu-description">
+                Currently pursuing a Bachelor of Technology with a focus on full‑stack development,
+                data structures, algorithms, and scalable systems.
+              </p>
+            </div>
+          </div>
+
+          <!-- 12th -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <p class="school-name-top">Delhi Public School Ghaziabad, Meerut Road</p>
+              <p class="timeline-date">Apr 2021 – Mar 2022</p>
+              <h3>Class 12th (Senior Secondary)</h3>
+            </div>
+          </div>
+
+          <!-- 10th -->
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <p class="school-name-top">Delhi Public School Ghaziabad, Meerut Road</p>
+              <p class="timeline-date">Apr 2018 – Mar 2019</p>
+              <h3>Class 10th (Secondary)</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container section-inner">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Certifications</h2>
+          <p>My professional credentials.</p>
+        </div>
+        <div class="certifications-grid">
+          <!-- Certificate 1 -->
+          <div class="certification-card glass-card" data-aos="fade-up">
+            <div class="cert-image-container">
+              <img src="c1.png" alt="Data Structures and Algorithm" class="cert-img">
+            </div>
+            <div class="cert-info">
+              <h3>Data Structures and Algorithm</h3>
+              <p class="cert-issuer">TUF (Take U Forward)</p>
+              <p class="cert-date">November 16, 2025</p>
+            </div>
+          </div>
+          <!-- Certificate 2 -->
+          <div class="certification-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="cert-image-container">
+              <img src="c2.png" alt="Building LLM Applications With Prompt Engineering" class="cert-img">
+            </div>
+            <div class="cert-info">
+              <h3>Building LLM Applications With Prompt Engineering</h3>
+              <p class="cert-issuer">NVIDIA</p>
+              <p class="cert-date">July 11, 2025</p>
+            </div>
+          </div>
+          <!-- Certificate 3 -->
+          <div class="certification-card glass-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="cert-image-container">
+              <img src="c3.png" alt="Cloud Computing" class="cert-img">
+            </div>
+            <div class="cert-info">
+              <h3>Cloud Computing</h3>
+              <p class="cert-issuer">NPTEL (IIT Kharagpur)</p>
+              <p class="cert-date">Jan – Apr 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container section-inner">
+        <div class="section-header" data-aos="fade-up">
+          <h2>Skills & Tech Stack</h2>
+          <p>Technologies I work with.</p>
+        </div>
+        <div class="skills-grid" data-aos="fade-up" data-aos-delay="50">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span>C++</span>
+              <span>Java</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="skill-tags">
+              <span>React.js</span>
+              <span>Next.js</span>
+              <span>Tailwind CSS</span>
+              <span>HTML5 / CSS3</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Backend & Database</h3>
+            <div class="skill-tags">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>MongoDB</span>
+              <span>Redis</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Tools & Platforms</h3>
+            <div class="skill-tags">
+              <span>Docker</span>
+              <span>AWS</span>
+              <span>Kafka</span>
+              <span>Git / GitHub</span>
+              <span>Postman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LeetCode Section -->
+    <section class="section" id="leetcode">
+      <div class="container section-inner leetcode-section">
+        <div class="section-header" data-aos="fade-up">
+          <h2>LeetCode Profile</h2>
+          <p>Live snapshot of my problem‑solving progress.</p>
+        </div>
+        <div class="leetcode-content" data-aos="zoom-in">
+          <!-- Replace Ashmit_Rana with your actual LeetCode username if different -->
+          <a
+            href="https://leetcode.com/u/ashmitrana_2k25/"
+            target="_blank"
+            rel="noreferrer"
+            class="leetcode-card-link"
+          >
+            <img
+              src="https://leetcard.jacoblin.cool/ashmitrana_2k25?theme=dark&ext=heatmap"
+              alt="LeetCode Stats - Ashmit_Rana"
+              class="leetcode-card"
+            />
+          </a>
+          <p class="leetcode-note">
+            This card updates automatically with my latest LeetCode stats.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container section-inner contact-section">
+        <div class="section-header contact-header" data-aos="fade-up">
+          <p class="contact-kicker">How can I help?</p>
+          <h2>Contact</h2>
+          <p>Let’s build something great together.</p>
+        </div>
+        <div class="contact-grid" data-aos="fade-up" data-aos-delay="50">
+          <div class="contact-text">
+            <p>
+              I’m open to full‑time roles, internships, and interesting side projects.
+              The fastest way to reach me is via email or LinkedIn.
+            </p>
+            <div class="contact-links">
+              <a href="mailto:ashmit.rana2019@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+              </a>
+              <a href="https://linkedin.com/in/ashmit-rana" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/ashmitrana24" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-card glass-card">
+            <h3>Resume</h3>
+            <p>Download my resume for a detailed overview of my experience.</p>
+            <a href="resume.pdf" target="_blank" class="btn primary full-width resume-trigger">
+              <i class="fa-solid fa-file-arrow-down"></i>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+        </main>
+
+        <footer class="footer">
+          <div class="container footer-inner">
+            <p>© <span id="year"></span> Ashmit Rana. All rights reserved.</p>
+            <a href="#top" class="back-to-top">
+              <i class="fa-solid fa-arrow-up"></i>
+            </a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
